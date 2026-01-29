@@ -11,7 +11,7 @@ This code serves as a support library for the **Analysis and Design of Algorithm
 * **Original Author:** Professor Miguel Toro (and ADDA teaching staff).
 * **Original Repository:** [migueltoro/adda_v5](https://github.com/migueltoro/adda_v5)
 
-I am hosting this copy solely to ensure the correct compilation and execution of the exercises and algorithms practiced in my main repository. All credit for the underlying structure and base class logic belongs to the original authors linked above.
+I am hosting this copy solely to ensure the correct compilation and execution of the exercises and algorithms practiced in that repository. All credit for the underlying structure and base class logic belongs to the original authors linked above.
 
 ## Usage
 
